@@ -266,3 +266,63 @@ _nothing suggested_
 
 _nothing suggested_
 
+## webiskam mendelu
+
+_nothing suggested_
+
+## iskam mendelu
+
+_nothing suggested_
+
+## webiskam
+
+_nothing suggested_
+
+## iskam
+
+_nothing suggested_
+
+## iskam muni
+
+_nothing suggested_
+
+## koleje muni platba
+
+_nothing suggested_
+
+## menza muni jídelníček
+
+_nothing suggested_
+
+## iskam vut
+
+_nothing suggested_
+
+## kam vut
+
+_nothing suggested_
+
+## kam vut jidelnicek
+
+_nothing suggested_
+
+## iskam czu
+
+_nothing suggested_
+
+## iskam vse
+
+_nothing suggested_
+
+## iskam cvut
+
+_nothing suggested_
+
+## iskam upol
+
+_nothing suggested_
+
+## iskam vsb
+
+_nothing suggested_
+
