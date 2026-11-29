@@ -64,5 +64,20 @@
   { "topic": "prijimacky", "hl": "cs", "q": "kolik percentil na muni" },
   { "topic": "prijimacky", "hl": "cs", "q": "přijímačky vut fit" },
   { "topic": "prijimacky", "hl": "cs", "q": "přijímačky vut fp" },
-  { "topic": "prijimacky", "hl": "cs", "q": "esf muni přijímačky" }
+  { "topic": "prijimacky", "hl": "cs", "q": "esf muni přijímačky" },
+  { "topic": "iskam", "hl": "cs", "q": "webiskam mendelu" },
+  { "topic": "iskam", "hl": "cs", "q": "iskam mendelu" },
+  { "topic": "iskam", "hl": "cs", "q": "webiskam" },
+  { "topic": "iskam", "hl": "cs", "q": "iskam" },
+  { "topic": "iskam", "hl": "cs", "q": "iskam muni" },
+  { "topic": "iskam", "hl": "cs", "q": "koleje muni platba" },
+  { "topic": "iskam", "hl": "cs", "q": "menza muni jídelníček" },
+  { "topic": "iskam", "hl": "cs", "q": "iskam vut" },
+  { "topic": "iskam", "hl": "cs", "q": "kam vut" },
+  { "topic": "iskam", "hl": "cs", "q": "kam vut jidelnicek" },
+  { "topic": "iskam", "hl": "cs", "q": "iskam czu" },
+  { "topic": "iskam", "hl": "cs", "q": "iskam vse" },
+  { "topic": "iskam", "hl": "cs", "q": "iskam cvut" },
+  { "topic": "iskam", "hl": "cs", "q": "iskam upol" },
+  { "topic": "iskam", "hl": "cs", "q": "iskam vsb" }
 ]
