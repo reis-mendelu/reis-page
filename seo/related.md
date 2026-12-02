@@ -1,4 +1,4 @@
-# What Google suggests, 2026-12-01
+# What Google suggests, 2026-12-02
 
 "Related searches" and "People also ask" per tracked query (gl=cz).
 
